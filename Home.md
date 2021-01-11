@@ -1,0 +1,1 @@
+What is the current state-of-the-art in super-resolution (SR)? Well, we need to define the problem of SR first. To the best of my knowledge, there are at least three category of problems related to SR: single image SR (SISR), stereo image SR (stereoSR), and multi-frame SR (videoSR). 
